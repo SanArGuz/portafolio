@@ -1,17 +1,8 @@
-# Portafolio 2021 — Santiago Arcila
+# Portafolio — Santiago Arcila
 
-Portafolio web personal (Next.js 10 + React 17) con una selección de proyectos de 2020–2021.
-
-Perfil y proyectos actuales:
+Sitio estático (`index.html`) con el perfil y los enlaces actuales:
 
 - GitHub: https://github.com/sarcilag
 - LinkedIn: https://linkedin.com/in/santiago-arcilag-dev
 
-## Desarrollo local
-
-```bash
-npm install
-npm run dev
-```
-
-El sitio se despliega en Vercel (`portafolio.sanarguz.vercel.app`).
+El portafolio original de 2021 (Next.js 10 + React 17) quedó en este mismo repositorio como referencia histórica. El sitio publicado en Vercel sirve `index.html` desde la raíz (framework "Other", sin build).
