@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Santiago Arcila Guzmán | Portafolio</title>
+    <meta
+      name="description"
+      content="Santiago Arcila Guzmán, Desarrollador Full Stack Senior. Enlaces al GitHub y LinkedIn actuales."
+    />
+    <style>
+      :root {
+        --blue: #0149a1;
+        --ink: #1f2933;
+        --muted: #52606d;
+        --line: #e4e6ea;
+        --bg: #f7f9fc;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+        color: var(--ink);
+        background: linear-gradient(180deg, #ffffff 0%, var(--bg) 100%);
+        line-height: 1.6;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 56px 24px 72px;
+      }
+      .eyebrow {
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        font-size: 0.78rem;
+        color: var(--muted);
+        margin: 0 0 8px;
+      }
+      h1 {
+        font-size: clamp(2rem, 5vw, 2.8rem);
+        line-height: 1.15;
+        color: var(--blue);
+        margin: 0 0 12px;
+      }
+      .lead {
+        font-size: 1.15rem;
+        margin: 0 0 24px;
+      }
+      .notice {
+        border-left: 4px solid var(--blue);
+        background: #ffffff;
+        border-radius: 0 8px 8px 0;
+        padding: 14px 18px;
+        margin: 0 0 28px;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin: 0 0 36px;
+      }
+      .btn {
+        display: inline-block;
+        padding: 12px 20px;
+        border-radius: 8px;
+        font-weight: 600;
+        text-decoration: none;
+      }
+      .btn-primary { background: var(--blue); color: #ffffff; }
+      .btn-secondary { background: #ffffff; color: var(--blue); border: 1px solid var(--blue); }
+      .btn:hover { opacity: 0.9; }
+      h2 {
+        font-size: 1.05rem;
+        margin: 0 0 12px;
+        color: var(--blue);
+      }
+      ul.repos {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      ul.repos li {
+        background: #ffffff;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 12px 16px;
+        margin-bottom: 10px;
+      }
+      ul.repos a { color: var(--blue); font-weight: 600; text-decoration: none; }
+      ul.repos a:hover { text-decoration: underline; }
+      ul.repos span { display: block; color: var(--muted); font-size: 0.95rem; }
+      footer {
+        margin-top: 40px;
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+      footer a { color: var(--blue); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">Portafolio</p>
+      <h1>Santiago Arcila Guzmán</h1>
+      <p class="lead">
+        Desarrollador Full Stack Senior. React, Next.js, TypeScript, Node.js, Java, Python e IA aplicada con Claude y LLM APIs.
+      </p>
+
+      <p class="notice">
+        Este sitio corresponde al portafolio de 2021 y ya no se actualiza. Los proyectos actuales, el código y las demos están en GitHub.
+      </p>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="https://github.com/sarcilag">Ver GitHub</a>
+        <a class="btn btn-secondary" href="https://linkedin.com/in/santiago-arcilag-dev">Ver LinkedIn</a>
+      </div>
+
+      <h2>Proyectos recientes</h2>
+      <ul class="repos">
+        <li>
+          <a href="https://github.com/sarcilag/merchant-campaign-portal">merchant-campaign-portal</a>
+          <span>Portal self-service de campañas de descuento para comercios. Next.js, TypeScript, Node.js y PostgreSQL.</span>
+        </li>
+        <li>
+          <a href="https://github.com/sarcilag/taxi24-be">taxi24-be</a>
+          <span>API REST de gestión de flota. NestJS, TypeScript, PostgreSQL y Swagger.</span>
+        </li>
+        <li>
+          <a href="https://github.com/sarcilag/drumroll-app">drumroll-app</a>
+          <span>Generador de imágenes comparativas antes/después para solicitar reseñas. Next.js, React, TypeScript y Sharp.</span>
+        </li>
+        <li>
+          <a href="https://github.com/sarcilag/CRM-VENTAS">CRM-VENTAS</a>
+          <span>CRM de ventas para leads y prospectos. React 19, Vite y Tailwind CSS.</span>
+        </li>
+      </ul>
+
+      <footer>
+        <a href="https://github.com/sarcilag">github.com/sarcilag</a> ·
+        <a href="https://linkedin.com/in/santiago-arcilag-dev">linkedin.com/in/santiago-arcilag-dev</a>
+      </footer>
+    </main>
+  </body>
+</html>
