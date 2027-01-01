@@ -12,6 +12,35 @@ export default function Slogan() {
             Una muestra de lo que podemos construir juntos
           </p>
 
+          <p
+            style={{
+              textAlign: 'center',
+              margin: '1rem 1.25rem 0',
+              fontSize: '1.15rem',
+              lineHeight: 1.6,
+              color: '#0149a1',
+            }}
+          >
+            Portafolio 2021. Perfil y proyectos actuales:{' '}
+            <a
+              href="https://github.com/sarcilag"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ textDecoration: 'underline', fontWeight: 600 }}
+            >
+              github.com/sarcilag
+            </a>{' '}
+            ·{' '}
+            <a
+              href="https://linkedin.com/in/santiago-arcilag-dev"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ textDecoration: 'underline', fontWeight: 600 }}
+            >
+              LinkedIn
+            </a>
+          </p>
+
           <div className={styles.images_container}>
             <Image
               src="/img/comentarios.png"
